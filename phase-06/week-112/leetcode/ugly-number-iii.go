@@ -51,9 +51,9 @@ func nthUglyNumber(n int, a int, b int, c int) int {
         if mid < 0 {
             fmt.Println(l, r, mid)
         }
-        lesser := count(mid)
+        upto := count(mid)
         switch {
-        case lesser < n:
+        case upto < n:
             l = mid + 1
         default:
             res = mid
